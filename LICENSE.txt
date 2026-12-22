@@ -1,0 +1,12 @@
+1MACH
+Copyright (c) 2026 Cyph CC. All rights reserved.
+
+The source code, artwork, sounds, text and design of this project are the
+property of Cyph CC.
+
+Viewing this repository and forking it on GitHub is permitted as allowed by
+GitHub's Terms of Service. Any other use, including copying, modifying,
+republishing, redistributing, selling, or publishing this game or parts of it
+under another name, requires prior written permission from Cyph CC.
+
+Contact: support.cyphcc@gmail.com
